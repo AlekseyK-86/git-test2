@@ -1,0 +1,1 @@
+git@github.com:AlekseyK-86/git-test2.git
